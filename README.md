@@ -122,7 +122,7 @@ One Universal Identity (OUI)
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-org/one-universal-identity.git
+   git clone https://github.com/devnova777/OUI.git
    cd one-universal-identity
    ```
 
